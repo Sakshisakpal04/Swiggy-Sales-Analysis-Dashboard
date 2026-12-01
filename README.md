@@ -55,16 +55,7 @@ The dashboard tracks the following key performance indicators:
 - **Average Rating:** Represents the average customer rating.
 
 These KPIs provide a quick overview of overall business performance.
-
-## 7. 📈 Dashboard Preview
-
-The dashboard provides an interactive overview of Swiggy's sales performance.
-
-### Dashboard Overview
-
-[Swiggy_Dashboard_and_Analyzed.xlsx]
-
-### Key Dashboard Features
+### 7.Key Dashboard Features
 - Interactive sales performance analysis.
 - Monthly, weekly, and daily sales trends.
 - Food category-wise performance.
