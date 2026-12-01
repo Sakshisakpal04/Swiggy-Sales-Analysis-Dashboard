@@ -1,7 +1,7 @@
 
 # Swiggy Sales Analysis Dashboard | Microsoft Excel
 
-## 1. Project Overview Dashboard.png.png
+## 1. Project Overview 
 
 The Swiggy Sales Analysis Dashboard is an interactive data analytics project developed using Microsoft Excel. The project analyzes 197K+ records to understand sales performance, customer preferences, ordering patterns, and business trends. The dashboard presents key business metrics through interactive visualizations, enabling users to explore sales performance across different categories, locations, and time periods.
 
