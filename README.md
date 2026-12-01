@@ -62,7 +62,7 @@ The dashboard provides an interactive overview of Swiggy's sales performance.
 
 ### Dashboard Overview
 
-![Swiggy Sales Dashboard](Screenshots/dashboard_overview.png)
+[Swiggy_Dashboard_and_Analyzed.xlsx]
 
 ### Key Dashboard Features
 - Interactive sales performance analysis.
